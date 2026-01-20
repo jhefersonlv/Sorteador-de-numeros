@@ -1,0 +1,42 @@
+:root {
+    /* Content Colors */
+    --content-primary: #fff;
+    --content-secondary: #c7c9cc;
+    --content-tertiary: #d9d9d9;
+    --content-brand: #c58de7;
+    --color-inverse: #030203;
+
+    /* Background Colors */
+    --bg-primary: #020202;
+    --bg-secondary: #111012;
+    --bg-tertiary: #24222e;
+    --bg-brand: #c58de7;
+    --bg-gray: #3d3d3d;
+
+    /* Accent Colors */
+    --accent-pink: #d586e0;
+    --accent-blue: #91a1fa;
+    --accent-green: #77c0a7;
+    --accent-lime: #d1dc97;
+    --accent-red: #e9a9b3;
+
+    /* gradients */
+    --bg-gradient-black: linear-gradient(to bottom,  rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0.6) 100%);
+    --gradient-1: linear-gradient( #77c0af 0%, #d1dc97 14.84%, #e9a9b3 32.15%, #d586e0 65.79%, #91a1fa 84.58%);
+    --bg-gradient: linear-gradient(#d586e0, 0%, #91a1fa 98.93%);
+    --gradient-content: linear-gradient(#c7c9cc, #3d3d3d);
+
+    /* Tipography */
+
+    --display-lg: 800 4.5rem/130% "Sora", sans-serif;
+    --display-md: 800 2.5rem/130% "Sora", sans-serif;
+    --display-sm: 700 2rem/130% "Sora", sans-serif;
+
+    --overline: 700 1rem/150% "Roboto Mono", monospace;
+
+    --paragraph-lg: 500 1rem/150% "Roboto Flex", sans-serif;
+    --paragraph-md: 500 0.875rem/150% "Roboto Flex", sans-serif;
+    --paragraph-sm: 500 0.75rem/150% "Roboto Flex", sans-serif;
+    --label-md: 700 1.25rem/150% "Roboto Flex", sans-serif;
+    --label-sm: 700 1rem/150% "Roboto Flex", sans-serif;
+}

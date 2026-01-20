@@ -1,0 +1,46 @@
+h1 {
+    font: var(--display-lg);
+    text-transform: uppercase;
+    color: var(--content-primary);
+    margin: 0;
+}
+
+h2 {
+    font: var(--display-md);
+    text-transform: uppercase;
+}
+
+h3 {
+    font: var(--display-sm);
+    text-transform: uppercase;
+}
+
+.overline {
+    font: var(--overline);
+    text-transform: uppercase;
+    background: var(--gradient-content);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent
+}
+
+.paragraph-lg {
+    font: var(--paragraph-lg);
+    color: var(--content-secondary);
+}
+
+.paragraph-md {
+    font: var(--paragraph-md);
+    color: var(--content-brand);
+}
+
+.paragraph-sm {
+    font: var(--paragraph-sm);
+    color: var(--content-secondary);
+}
+
+.label-md {
+    font: var(--label-md);
+    text-transform: uppercase;
+    color: var(--content-primary);
+}
