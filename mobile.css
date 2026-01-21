@@ -1,0 +1,40 @@
+header {
+    display: flex;
+    margin: 2.75rem 0;
+    justify-content: center;
+    
+}
+
+/* Mobile layout */
+.container {
+    flex-direction: column;
+}
+
+/* Ordem dos blocos principais */
+main {
+    order: 1;
+}
+
+aside {
+    order: 2;
+}
+
+/* main precisa ser flex para o order funcionar no faq */
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+/* FAQ vai para o final */
+#faq {
+    order: 3;
+}
+
+h1 {
+    font: var(--display-md);
+}
+
+#titleForm {
+    width: 24.125rem;
+}
+

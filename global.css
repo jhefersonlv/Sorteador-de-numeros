@@ -44,3 +44,7 @@ h3 {
     text-transform: uppercase;
     color: var(--content-primary);
 }
+
+.hidden {
+    display: none;
+}
